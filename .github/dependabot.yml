@@ -1,0 +1,12 @@
+# Weekly grouped updates. The cooldown leaves time for a compromised release to be pulled.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    cooldown:
+      default-days: 7
+    groups:
+      github-actions:
+        patterns: ["*"]
